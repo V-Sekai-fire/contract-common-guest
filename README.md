@@ -1,4 +1,4 @@
-# contract-guest-common-guest
+# contract-common-guest
 
 Shared C++ code the sandboxed guest programs include: a BLAKE3 hash, the mesh wire format and a triangle BVH for geometry queries.
 
